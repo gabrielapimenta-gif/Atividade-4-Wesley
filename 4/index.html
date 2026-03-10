@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cine FliX</title>
+    <script src="https://kit.fontawesome.com/fc2d6df779.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="assets/estilo.css">
+</head>
+<body>
+    <header onclick="voltarHome()" style="cursor:pointer">
+        Cine FliX
+    </header>
+
+    <main class="container" id="home-page">
+        <div class="filme" onclick="verDetalhes('batman')">
+            <img src="assets/filmes/batman.png" alt="Batman">
+            <p>Batman</p>
+        </div>
+        <div class="filme" onclick="verDetalhes('IT')">
+            <img src="assets/filmes/it.png" alt="IT">
+            <p>IT</p>
+        </div>
+        <div class="filme" onclick="verDetalhes('sinners')">
+            <img src="assets/filmes/sinners.png" alt="Sinners">
+            <p>Sinners</p>
+        </div>
+    </main>
+
+    <section id="detalhes-page" class="hidden">
+        <div class="container-detalhes">
+            <button class="btn-voltar" onclick="voltarHome()">
+                <i class="fa fa-arrow-left"></i> Voltar
+            </button>
+            <div class="info-filme">
+                <img id="det-img" src="" alt="">
+                <div class="texto-detalhes">
+                    <h2 id="det-titulo">Título do Filme</h2>
+                    <p><strong><i class="fa fa-ticket"></i> Preço:</strong> R$ <span id="det-preco"></span></p>
+                    <p><strong><i class="fa fa-video-camera"></i> Tipo:</strong> <span id="det-tipo"></span></p>
+                    <p><strong><i class="fa fa-building"></i> Salas:</strong> <span id="det-salas"></span></p>
+                    <div class="horarios">
+                        <strong><i class="fa fa-clock-o"></i> Horários:</strong>
+                        <div id="det-horarios" class="chips"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <section class="nome">Cine FliX</section>
+        <section class="endereco">
+            Avenida Afonso Pena, n. 1.800, Centro, Belo Horizonte, MG, Brasil, CEP.: 31.435-700.
+        </section>
+        <div class="container-footer">
+            <section class="telefone">
+                <i class="fa fa-phone" aria-hidden="true"></i> +55 31 3798 4498
+            </section>
+            <section class="whatsapp">
+                <i class="fa fa-whatsapp" aria-hidden="true"></i> +55 31 9 9985 6487
+            </section>
+            <section class="facebook">
+                <a href="http://www.facebook.com.br">
+                    <i class="fa fa-facebook-official" aria-hidden="true"></i> Facebook
+                </a>
+            </section>
+        </div>
+    </footer>
+
+    <script src="assets/funcionalidade.js"></script>
+</body>
+</html>
